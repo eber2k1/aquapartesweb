@@ -45,7 +45,6 @@ export const MainPage = () => {
                 isOpen={isSplashOpen}
                 onClose={() => setIsSplashOpen(false)}
                 images={[
-                    '/adds/Resina-Purolite.jpeg',
                     '/adds/Electrobomba-multietapas-booster.jpeg'
                 ]}
                 intervalMs={10000}
