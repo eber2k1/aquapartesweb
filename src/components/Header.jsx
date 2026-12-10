@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { DropdownCategories } from "./DropdownCategories";
 import CartIcon from "./CartIcon";
 import InstallPWA from "./InstallPWA";
+import GlobalSearch from "./GlobalSearch";
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
@@ -167,8 +168,10 @@ export default function Header() {
             {/* PWA Install Button integrado en el header */}
             <InstallPWA inline={true} />
             
+            <GlobalSearch />
+
             {/* Desktop Cart - Mejorado */}
-            <div className="ml-6 pl-6 border-l border-white/20">
+            <div className="ml-2 pl-4 border-l border-white/20">
               <div className="p-2 hover:bg-white/10 rounded-lg transition-all duration-200">
                 <CartIcon />
               </div>
@@ -177,6 +180,7 @@ export default function Header() {
 
           {/* Mobile Menu Button & Cart - Mejorado */}
           <div className="lg:hidden flex items-center space-x-3 pr-4 sm:pr-0">
+            <GlobalSearch />
             <div className="p-2 hover:bg-white/10 rounded-lg transition-all duration-200">
               <CartIcon />
             </div>

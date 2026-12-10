@@ -18,6 +18,8 @@ export function Products() {
     const location = useLocation();
     const currentUrl = window.location.origin + location.pathname;
     const [pageLoading, setPageLoading] = useState(true);
+    // El buscador global manda /productos?q=...; key + initialValue remontan el campo con ese término.
+    const urlQuery = new URLSearchParams(location.search).get('q') || '';
     
     // Use custom hooks for products and filters
     const {
@@ -155,7 +157,9 @@ export function Products() {
                     <div className="flex-1">
                         {/* Search and Sort */}
                         <div className="mb-6 flex flex-col sm:flex-row gap-4">
-                            <ProductSearch 
+                            <ProductSearch
+                                key={urlQuery}
+                                initialValue={urlQuery}
                                 searchTerm={searchTerm}
                                 onSearch={handleSearch}
                                 className="flex-1"
