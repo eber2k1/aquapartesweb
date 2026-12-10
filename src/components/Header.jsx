@@ -72,7 +72,7 @@ export default function Header() {
       >
         <div className="w-full px-0 sm:px-6 lg:px-12 h-20 sm:h-24 lg:h-28 flex justify-between items-center">
           {/* Logo Section - Mejorado */}
-          <div className="flex items-center pl-4 sm:pl-0">
+          <div className="flex items-center pl-4 sm:pl-0 shrink-0">
             <Link to="/" className="group flex items-center transition-all duration-300 hover:scale-105">
               <div className="relative bg-white h-20 sm:h-24 lg:h-28 flex items-center px-2 sm:px-3 lg:px-4 shadow-md ">
                 <img
@@ -179,14 +179,14 @@ export default function Header() {
           </nav>
 
           {/* Mobile Menu Button & Cart - Mejorado */}
-          <div className="lg:hidden flex items-center space-x-3 pr-4 sm:pr-0">
+          <div className="lg:hidden flex items-center space-x-0 sm:space-x-3 pr-2 sm:pr-0">
             <GlobalSearch />
-            <div className="p-2 hover:bg-white/10 rounded-lg transition-all duration-200">
+            <div className="p-1 sm:p-2 hover:bg-white/10 rounded-lg transition-all duration-200">
               <CartIcon />
             </div>
-            
+
             {/* PWA Install Button para header móvil */}
-            <div className="p-1">
+            <div className="p-0 sm:p-1">
               <InstallPWA inline={true} />
             </div>
             
